@@ -3,7 +3,7 @@
     "targetLang": "es",
     "generatedBy": "LLM translation (Claude); English is authoritative (core#9). Attributed claims keep their hedges and attribution; quoted Spanish declarations pass through verbatim.",
     "keying": "exact English source string from data/chronology.json",
-    "coverage": "124/124"
+    "coverage": "131/131"
   },
   "strings": {
     "'Democracia Siempre' — not a GdP event": "'Democracia Siempre' — no es un evento del GdP",
@@ -129,6 +129,13 @@
     "A statement of 3 October expresses concern over a 'campaña de lawfare' against Morales. Another, published on 28 October, rejects what the group calls 'el intento de magnicidio' against Morales and supports the investigations under way to clarify what happened.": "Una declaración del 3 de octubre expresa preocupación por una 'campaña de lawfare' contra Morales. Otra, publicada el 28 de octubre, rechaza lo que el grupo llama 'el intento de magnicidio' contra Morales y apoya las investigaciones en curso para esclarecer lo sucedido.",
     "The group publishes statements on Bolivia's crisis (22 May) and on Iván Cepeda, a member, reaching Colombia's presidential runoff (31 May); it reports a virtual meeting of leaders from 23 countries with the Peruvian presidential candidate Roberto Sánchez (20 June) and voices alarm over perceptions of lawfare in Spain (6 July). The XI Encuentro follows in La Rioja, Argentina, on 11–13 December 2026.": "El grupo publica declaraciones sobre la crisis de Bolivia (22 de mayo) y sobre el paso de Iván Cepeda, miembro del grupo, a la segunda vuelta presidencial de Colombia (31 de mayo); informa de una reunión virtual de liderazgos de 23 países con el candidato presidencial peruano Roberto Sánchez (20 de junio) y expresa alarma por la percepción de lawfare en España (6 de julio). El XI Encuentro se celebra después en La Rioja, Argentina, del 11 al 13 de diciembre de 2026.",
     "Senator of Colombia 2022–2026; founding member.": "Senadora de Colombia 2022–2026; miembro fundadora.",
-    "Founding signatory from Mexico; the group's list names Cárdenas as 'integrante eterno'. The Mexican press reported the death, at 92, on 28 October 2026.": "Firmante fundador de México; la lista del grupo nombra a Cárdenas como 'integrante eterno'. La prensa mexicana informó de su muerte, a los 92 años, el 28 de octubre de 2026."
+    "Founding signatory from Mexico; the group's list names Cárdenas as 'integrante eterno'. The Mexican press reported the death, at 92, on 28 October 2026.": "Firmante fundador de México; la lista del grupo nombra a Cárdenas como 'integrante eterno'. La prensa mexicana informó de su muerte, a los 92 años, el 28 de octubre de 2026.",
+    "b. 1973": "n. 1973",
+    "b. 1945": "n. 1945",
+    "b. 1950": "n. 1950",
+    "b. 1959": "n. 1959",
+    "b. 1960": "n. 1960",
+    "b. 1955": "n. 1955",
+    "b. 1986": "n. 1986"
   }
 }
