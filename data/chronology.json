@@ -65,6 +65,7 @@
   ],
   "events": [
     {
+      "id": "i-encuentro-founding",
       "year": 2019,
       "date": "2019-07-12/14",
       "dateVerified": true,
@@ -79,6 +80,7 @@
       ]
     },
     {
+      "id": "ii-encuentro-el-cambio-es-el-progresismo",
       "year": 2019,
       "date": "2019-11-08/10",
       "dateVerified": true,
@@ -92,6 +94,7 @@
       ]
     },
     {
+      "id": "bolivia-the-golpe-statement",
       "year": 2019,
       "date": "2019-11-10/11",
       "dateVerified": true,
@@ -105,6 +108,7 @@
       ]
     },
     {
+      "id": "clajud-launched",
       "year": 2020,
       "date": "2020-01-24",
       "dateVerified": true,
@@ -118,6 +122,7 @@
       ]
     },
     {
+      "id": "pandemic-encuentros-iii-vi",
       "year": 2020,
       "date": "2020-04/07",
       "dateVerified": false,
@@ -131,6 +136,7 @@
       ]
     },
     {
+      "id": "manifiesto-progresista",
       "year": 2021,
       "date": "2021-02-08/11",
       "dateVerified": false,
@@ -144,6 +150,7 @@
       ]
     },
     {
+      "id": "vii-encuentro",
       "year": 2021,
       "date": "2021-11-29/12-01",
       "dateVerified": true,
@@ -156,6 +163,7 @@
       ]
     },
     {
+      "id": "assange-letter",
       "year": 2021,
       "date": "2021-12-12",
       "dateVerified": true,
@@ -169,6 +177,7 @@
       ]
     },
     {
+      "id": "viii-encuentro",
       "year": 2022,
       "date": "2022-11-10/11",
       "dateVerified": true,
@@ -181,6 +190,7 @@
       ]
     },
     {
+      "id": "ix-encuentro",
       "year": 2023,
       "date": "2023-09-30/10-01",
       "dateVerified": false,
@@ -194,6 +204,7 @@
       ]
     },
     {
+      "id": "milei-era-opens",
       "year": 2023,
       "date": "2023-12",
       "dateVerified": true,
@@ -206,6 +217,7 @@
       ]
     },
     {
+      "id": "ocupese-de-lo-importante",
       "year": 2024,
       "date": "2024-05-23",
       "dateVerified": true,
@@ -218,6 +230,7 @@
       ]
     },
     {
+      "id": "zuniga-coup-attempt",
       "year": 2024,
       "date": "2024-06-26/29",
       "dateVerified": true,
@@ -232,6 +245,7 @@
       ]
     },
     {
+      "id": "x-encuentro-and-the-coexistence-proof",
       "year": 2024,
       "date": "2024-06-28/29",
       "dateVerified": true,
@@ -246,6 +260,7 @@
       ]
     },
     {
+      "id": "venezuela-election-controversy",
       "year": 2024,
       "date": "2024-07/08",
       "dateVerified": true,
@@ -259,6 +274,7 @@
       ]
     },
     {
+      "id": "alberto-fernandez-suspended",
       "year": 2024,
       "date": "2024-08-09/10",
       "dateVerified": true,
@@ -271,6 +287,7 @@
       ]
     },
     {
+      "id": "defense-of-evo-morales",
       "year": 2024,
       "date": "2024-10",
       "dateVerified": true,
@@ -283,6 +300,7 @@
       ]
     },
     {
+      "id": "five-year-self-assessment",
       "year": 2024,
       "date": "2024-07",
       "dateVerified": true,
@@ -294,6 +312,7 @@
       ]
     },
     {
+      "id": "death-of-pepe-mujica",
       "year": 2025,
       "date": "2025-05-13",
       "dateVerified": true,
@@ -306,6 +325,7 @@
       ]
     },
     {
+      "id": "democracia-siempre-not-a-gdp-event",
       "year": 2025,
       "date": "2025-07",
       "dateVerified": false,
@@ -317,6 +337,7 @@
       ]
     },
     {
+      "id": "joint-statement-with-the-progressive",
       "year": 2025,
       "date": "2025-12-23",
       "dateVerified": true,
@@ -328,6 +349,7 @@
       ]
     },
     {
+      "id": "2026-activity",
       "year": 2026,
       "date": "2026-05/12",
       "dateVerified": true,
@@ -346,6 +368,7 @@
   ],
   "figures": [
     {
+      "id": "marco-enriquez-ominami",
       "name": "Marco Enríquez-Ominami",
       "role": "Chilean ex-presidential candidate; founder and executive coordinator — the group's public face; his Fundación Progresa provides operational support.",
       "dates": "b. 1973",
@@ -356,6 +379,7 @@
       ]
     },
     {
+      "id": "luiz-inacio-lula-da-silva",
       "name": "Luiz Inácio Lula da Silva",
       "role": "Member; his November 2019 release from prison was the group's first emblematic cause; president of Brazil since 2023.",
       "dates": "b. 1945",
@@ -366,6 +390,7 @@
       ]
     },
     {
+      "id": "ernesto-samper",
       "name": "Ernesto Samper",
       "role": "Colombian ex-president; founder and co-coordinator; his Corporación Escenarios is one of the group's support institutions.",
       "dates": "b. 1950",
@@ -376,6 +401,7 @@
       ]
     },
     {
+      "id": "alberto-fernandez",
       "name": "Alberto Fernández",
       "role": "Argentine ex-president; co-founder and host of the II Encuentro; participation suspended in August 2024 after a gender-violence complaint (the complaint is attributed; the suspension is the group's own act).",
       "dates": "b. 1959",
@@ -386,6 +412,7 @@
       ]
     },
     {
+      "id": "dilma-rousseff-rafael-correa-evo-morales",
       "name": "Dilma Rousseff, Rafael Correa, Evo Morales",
       "role": "Ex-presidents of Brazil, Ecuador and Bolivia; members — Morales at the center of the group's Bolivia statements of 2019 and 2024.",
       "country": "Brazil / Ecuador / Bolivia",
@@ -397,6 +424,7 @@
       ]
     },
     {
+      "id": "jose-pepe-mujica",
       "name": "José 'Pepe' Mujica",
       "role": "Uruguayan ex-president; member and moral reference; died 13 May 2025 at 89.",
       "dates": "1935–2025",
@@ -407,6 +435,7 @@
       ]
     },
     {
+      "id": "jose-luis-rodriguez-zapatero",
       "name": "José Luis Rodríguez Zapatero",
       "role": "Spanish ex-prime minister; member — the group's southern-European extension.",
       "dates": "b. 1960",
@@ -416,6 +445,7 @@
       ]
     },
     {
+      "id": "clara-lopez-obregon",
       "name": "Clara López Obregón",
       "role": "Senator of Colombia 2022–2026; founding member.",
       "country": "Colombia",
@@ -425,6 +455,7 @@
       ]
     },
     {
+      "id": "baltasar-garzon",
       "name": "Baltasar Garzón",
       "role": "Spanish ex-judge; head of CLAJUD since its January 2020 launch.",
       "dates": "b. 1955",
@@ -435,6 +466,7 @@
       ]
     },
     {
+      "id": "cuauhtemoc-cardenas",
       "name": "Cuauhtémoc Cárdenas",
       "role": "Founding signatory from Mexico; the group's list names Cárdenas as 'integrante eterno'. The Mexican press reported the death, at 92, on 28 October 2026.",
       "dates": "1934–2026",
@@ -446,6 +478,7 @@
       ]
     },
     {
+      "id": "irene-montero",
       "name": "Irene Montero",
       "role": "Spanish MEP and ex-equality minister; listed on the current official members page — whether she was a 2019 founding signatory is unverified and flagged.",
       "country": "Spain",
@@ -454,6 +487,7 @@
       ]
     },
     {
+      "id": "gabriel-boric",
       "name": "Gabriel Boric",
       "role": "NOT a member: Chile's president has repeatedly sent greetings to encuentros and named Chile's participants, but does not appear on the member list — recorded to prevent a common conflation.",
       "dates": "b. 1986",
@@ -545,6 +579,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "gdp-encuentro1",
