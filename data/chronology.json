@@ -6,7 +6,7 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/grupopuebla/",
-    "lastUpdated": "2026-07-19",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset on a young, politically contested organization. Official grupodepuebla.org pages are volatile (the site has already been reorganized) and are archived where possible; the 'renamed Foro de São Paulo' narrative comes from opinion journalism and is presented as an attributed claim, rebutted with the documented coexistence of both organizations; membership lists fluctuate and are dated. Corrections against primary sources are welcome."
   },
   "facts": [
@@ -37,7 +37,7 @@
     },
     {
       "label": "Key distinction",
-      "value": "NOT the Foro de São Paulo renamed: the FSP (1990, São Paulo) is a forum of PARTIES; the Grupo de Puebla (2019) is a forum of individuals — both exist today and met separately, simultaneously, in Tegucigalpa in June 2024.",
+      "value": "NOT the Foro de São Paulo renamed: the FSP (1990, São Paulo) is a forum of PARTIES; the Grupo de Puebla (2019) is a forum of individuals — both exist today and met in Tegucigalpa in the same week of June 2024, on separate days per EFE's advance report.",
       "sources": [
         "swissinfo-tegucigalpa",
         "gdp-encuentro10"
@@ -70,11 +70,12 @@
       "dateVerified": true,
       "place": "Puebla, Mexico",
       "title": "I Encuentro — founding",
-      "text": "Over 30 leaders from about 12 countries meet at the 'Encuentro Latinoamericano ProgresivaMente', driven by Marco Enríquez-Ominami with Alberto Fernández, Ernesto Samper and Aloizio Mercadante; the Declaración de Puebla (14 July) constitutes the group, with founding statements on progressive dialogue, 'lawfare' and Venezuela. López Obrador never joined: Morena was represented by its president Yeidckol Polevnsky — the 'AMLO patronage' framing belongs to critical outlets and is attributed.",
+      "text": "Over 30 leaders from about 12 countries meet at the 'Encuentro Latinoamericano ProgresivaMente', driven by Marco Enríquez-Ominami with Alberto Fernández, Ernesto Samper and Aloizio Mercadante; the Declaración de Puebla (14 July) constitutes the group, with founding statements on progressive dialogue, 'lawfare' and Venezuela. The declaration celebrates the election victory of López Obrador and Morena, but López Obrador is not among its signatories, who include Cuauhtémoc Cárdenas and Yeidckol Polevnsky. Two critical accounts credit others with the founding: an Infobae opinion column of 2023 says the initiative was 'dirigida por los presidentes Alberto Fernández de Argentina y Andrés Manuel López Obrador de México', while GIS Reports says the Foro de São Paulo 'played a key role in establishing the Puebla Group'.",
       "sources": [
         "gdp-encuentro1",
         "redh-declaracion",
-        "gisreports-fsp"
+        "gisreports-fsp",
+        "infobae-relevo"
       ]
     },
     {
@@ -83,7 +84,7 @@
       "dateVerified": true,
       "place": "Buenos Aires, Argentina",
       "title": "II Encuentro — 'El cambio es el progresismo'",
-      "text": "32 leaders from 12 countries, hosted by president-elect Alberto Fernández; opened with a video message from Lula, freed from prison on 8 November: 'Estoy libre y con muchas ganas de pelear'.",
+      "text": "32 leaders from 12 countries, hosted by president-elect Alberto Fernández; opened with a video message from Lula, freed from prison on 8 November: 'Estoy libre y con muchas ganas de luchar'.",
       "sources": [
         "gdp-encuentro2",
         "pagina12-lula",
@@ -96,10 +97,11 @@
       "dateVerified": true,
       "place": "Buenos Aires, Argentina",
       "title": "Bolivia: the 'golpe' statement",
-      "text": "From Buenos Aires the group declares Evo Morales's ouster 'un golpe de estado', demands the interim government return power, and condemns 'arbitrary persecution of progressive leaders'.",
+      "text": "After Evo Morales resigns, the group declares that 'un golpe de estado' has taken place, demands respect for the physical integrity of the members of his government, and calls for 'la continuidad del proceso electoral transparente y sin restricciones' and for the acts of violence to be clarified. A separate text of the same day, the final declaration of the II Encuentro, had backed Morales's call for new elections — overtaken by his resignation, Infobae notes — and urged the rejection of a judiciary and media that 'persiguen arbitrariamente a líderes y lideresas progresistas'.",
       "sources": [
         "perfil-bolivia",
-        "infobae-persecucion"
+        "infobae-persecucion",
+        "nodal-declaracion2"
       ]
     },
     {
@@ -108,10 +110,11 @@
       "dateVerified": true,
       "place": "Santiago, Chile",
       "title": "CLAJUD launched",
-      "text": "The Consejo Latinoamericano de Justicia y Democracia — agreed at the founding meeting per the official site — is publicly launched under ex-judge Baltasar Garzón to study 'lawfare' and human-rights cases; members include Carol Proner and Adoración Guamán, with E. Raúl Zaffaroni contributing to its publications.",
+      "text": "The Consejo Latinoamericano de Justicia y Democracia — agreed at the founding meeting per the official site — is publicly launched under ex-judge Baltasar Garzón to study 'lawfare' and human-rights cases; members include Carol Proner and Adoración Guamán. E. Raúl Zaffaroni is not on the current member list but is credited as an author in two of its books.",
       "sources": [
         "gdp-clajud",
-        "emol-clajud"
+        "emol-clajud",
+        "gdp-publicaciones"
       ]
     },
     {
@@ -129,11 +132,11 @@
     },
     {
       "year": 2021,
-      "date": "2021-02-11/18",
+      "date": "2021-02-08/11",
       "dateVerified": false,
       "place": "Virtual",
       "title": "The Manifiesto Progresista",
-      "text": "A 33-point manifesto proposes a 'modelo solidario de desarrollo' as the alternative to neoliberalism; presentation dated 11 February by Cubadebate/teleSUR and 18 February by others — the divergence is recorded against the official PDF.",
+      "text": "A 33-point manifesto proposes a 'modelo solidario de desarrollo' as the alternative to neoliberalism; the official PDF is dated 8 February 2021 on its cover and 'Enero 2021' on its last page, the group's web page went up on 10 February, and Cubadebate reported the presentation on 11 February.",
       "sources": [
         "gdp-manifiesto-pdf",
         "gdp-manifiesto",
@@ -154,14 +157,15 @@
     },
     {
       "year": 2021,
-      "date": "2021-12-13",
+      "date": "2021-12-12",
       "dateVerified": true,
       "place": "International",
       "title": "The Assange letter",
-      "text": "The group and CLAJUD — with signatures including Lula, Dilma Rousseff, Samper and Lugo — demand Julian Assange's freedom after the Westminster extradition ruling; later statements after his 2024 release credited Correa's asylum decision.",
+      "text": "The group and CLAJUD — with signatures including Lula, Dilma Rousseff, Samper and Lugo — demand Julian Assange's freedom after the Westminster extradition ruling; in a statement of 4 October 2024, after Assange's release, the group credited Rafael Correa with granting asylum in 2012.",
       "sources": [
         "gdp-assange",
-        "lulalivre-assange"
+        "lulalivre-assange",
+        "gdp-assange-correa"
       ]
     },
     {
@@ -182,7 +186,7 @@
       "dateVerified": false,
       "place": "Puebla, Mexico",
       "title": "IX Encuentro",
-      "text": "About 200 leaders from ~21 countries return to Puebla — in person Samper, Evo Morales, Correa, Zelaya, Leonel Fernández and Zapatero; virtually Lula, Mujica, Dilma and Alberto Fernández. The declaration warns of 'una derecha antidemocrática... con ideología fascista'. Dates diverge: 30 Sep–1 Oct (official/SELA) vs 1–3 Oct (ES Wikipedia) — recorded.",
+      "text": "About 200 leaders from ~21 countries return to Puebla — in person Samper, Evo Morales, Correa, Zelaya, Leonel Fernández and Zapatero; virtually Lula, Mujica, Dilma and Alberto Fernández. The declaration warns of 'una derecha antidemocrática que avanza, sin embargo, democráticamente, con esa vieja ideología, el fascismo'. Dates diverge: 30 Sep–1 Oct (official/SELA) vs 1–3 Oct (ES Wikipedia) — recorded.",
       "sources": [
         "gdp-encuentro9",
         "sela-ix",
@@ -195,7 +199,7 @@
       "dateVerified": true,
       "place": "Argentina",
       "title": "The Milei era opens",
-      "text": "After Javier Milei takes office the group calls his mega-decree 'un atropello al sistema republicano'; Milei's allies (Fundación Disenso) had cast him as 'the alternative to the Grupo de Puebla and the Foro de São Paulo' — a useful specimen of how right-wing discourse conflates the two organizations.",
+      "text": "After Javier Milei takes office the group calls his December emergency decree 'un acto de avasallamiento al sistema republicano'. On 20 November, before the inauguration, Jorge Martín Frías, director of Fundación Disenso — which RPP links to the Spanish party Vox — had told the broadcaster: 'Milei representa una alternativa en Argentina en las últimas décadas y, sobre todo, al grupo de Puebla y al Foro de Sao Paulo'. The remark names the two organizations side by side.",
       "sources": [
         "gdp-milei",
         "rpp-disenso"
@@ -207,7 +211,7 @@
       "dateVerified": true,
       "place": "International",
       "title": "'Ocúpese de lo importante'",
-      "text": "After Milei mocks the group, it replies with the statement 'Ocúpese de lo importante'.",
+      "text": "After Milei, presenting a book, accuses the group of wanting to 'voltear a este gobierno', it replies with the statement 'Ocúpese de lo importante'.",
       "sources": [
         "gdp-milei",
         "emol-milei"
@@ -215,13 +219,16 @@
     },
     {
       "year": 2024,
-      "date": "2024-06-26/27",
-      "dateVerified": false,
+      "date": "2024-06-26/29",
+      "dateVerified": true,
       "place": "Bolivia",
       "title": "The Zúñiga coup attempt",
-      "text": "The group repudiates the attempted coup in Bolivia; the Bolivian government's pushback to the statement is reported — single-source, flagged.",
+      "text": "On 26 June the group repudiates the army commander Juan José Zúñiga's threat to detain Evo Morales over a possible 2025 candidacy, and asks President Luis Arce to uphold the armed forces' non-deliberative role in politics. Hours later Bolivia's Foreign Ministry rejects that statement, saying it suggested that Arce was staging an 'autogolpe'. The group's repudiation of the coup attempt itself comes days later, in its Tegucigalpa declaration.",
       "sources": [
-        "brujula-zuniga"
+        "gdp-zuniga",
+        "correodelsur-zuniga",
+        "brujula-zuniga",
+        "gdp-neofascismo"
       ]
     },
     {
@@ -230,7 +237,7 @@
       "dateVerified": true,
       "place": "Tegucigalpa, Honduras",
       "title": "X Encuentro — and the coexistence proof",
-      "text": "Hosted by President Xiomara Castro on the 15th anniversary of the 2009 coup against Zelaya; declaration 'Renovar el progresismo para relanzar la esperanza' and a call for a 'plan de acción para frenar el neofascismo'. Crucially for disambiguation: the Foro de São Paulo, the Grupo de Puebla, the Progressive International and CELAC Social all met the same week in Tegucigalpa as separate organizations.",
+      "text": "Hosted by President Xiomara Castro on the 15th anniversary of the 2009 coup against Zelaya; declaration 'Renovar el progresismo para relanzar la esperanza' and a call for a 'plan de acción para frenar el neofascismo'. Crucially for disambiguation: the Foro de São Paulo, the Grupo de Puebla, the Progressive International and CELAC Social all met the same week in Tegucigalpa as separate organizations. EFE's advance report put the Foro and the group on separate days; Diálogo Político, critical, writes that the four met 'al mismo tiempo y en el mismo lugar' and reads that as close coordination.",
       "sources": [
         "gdp-encuentro10",
         "gdp-neofascismo",
@@ -244,10 +251,11 @@
       "dateVerified": true,
       "place": "Venezuela",
       "title": "The Venezuela election controversy",
-      "text": "The group's statement on the 28 July 2024 election — 'monitoring the process, no external interference' — draws criticism including from within its own orbit; Emol titles it 'El complicado momento del Grupo de Puebla'.",
+      "text": "On the night of the 28 July presidential election the group posts on X: 'Felicitamos a Venezuela por su proceso electoral, la voluntad del pueblo siempre es guía. Gloria al bravo pueblo'. The next night two of its members who had observed the vote, Ernesto Samper and Leonel Fernández, jointly ask the electoral council (CNE) to publish 'la totalidad de las actas de escrutinio'. Emol reports on 9 August that Marco Enríquez-Ominami and Celso Amorim also called for the tally sheets, that Luis Arce and Rafael Correa had congratulated Nicolás Maduro, and that José Luis Rodríguez Zapatero was the only one of the observers who had not commented; its headline is 'El complicado momento del Grupo de Puebla'. A month before the vote, in Tegucigalpa, the group had said it was following the process so that it would take place 'en paz, sin injerencias externas'.",
       "sources": [
-        "gdp-venezuela",
-        "emol-crisis"
+        "emol-crisis",
+        "emol-venezuela-actas",
+        "gdp-neofascismo"
       ]
     },
     {
@@ -268,9 +276,10 @@
       "dateVerified": true,
       "place": "Bolivia",
       "title": "Defense of Evo Morales",
-      "text": "Statements of concern over a 'lawfare campaign' against Morales (4 October) and rejection of the alleged assassination attempt against him (27 October).",
+      "text": "A statement of 3 October expresses concern over a 'campaña de lawfare' against Morales. Another, published on 28 October, rejects what the group calls 'el intento de magnicidio' against Morales and supports the investigations under way to clarify what happened.",
       "sources": [
-        "infobae-evo"
+        "infobae-evo",
+        "gdp-evo-atentado"
       ]
     },
     {
@@ -309,8 +318,8 @@
     },
     {
       "year": 2025,
-      "date": "2025-12-24",
-      "dateVerified": false,
+      "date": "2025-12-23",
+      "dateVerified": true,
       "place": "International",
       "title": "Joint statement with the Progressive International",
       "text": "The Grupo de Puebla and the Progressive International jointly condemn the US 'economic war' on Venezuela, signed by leaders from ~20 countries — confirming the two are distinct organizations that co-sign.",
@@ -320,13 +329,17 @@
     },
     {
       "year": 2026,
-      "date": "2026-05/07",
-      "dateVerified": false,
+      "date": "2026-05/12",
+      "dateVerified": true,
       "place": "International",
       "title": "2026 activity",
-      "text": "From the official comunicados page (retrieved July 2026): statements on Bolivia's crisis (May), celebration of member Iván Cepeda reaching Colombia's presidential runoff (31 May), a virtual meeting of leaders from 23 countries (June), and a lawfare statement regarding Spain (July). No XI Encuentro has been held as of July 2026 — the official index still ends at Tegucigalpa.",
+      "text": "The group publishes statements on Bolivia's crisis (22 May) and on Iván Cepeda, a member, reaching Colombia's presidential runoff (31 May); it reports a virtual meeting of leaders from 23 countries with the Peruvian presidential candidate Roberto Sánchez (20 June) and voices alarm over perceptions of lawfare in Spain (6 July). The XI Encuentro follows in La Rioja, Argentina, on 11–13 December 2026.",
       "sources": [
-        "gdp-comunicados",
+        "gdp-bolivia-2026",
+        "gdp-cepeda-2026",
+        "gdp-peru-2026",
+        "gdp-espana-2026",
+        "gdp-fundadores",
         "gdp-encuentros"
       ]
     }
@@ -373,13 +386,14 @@
       ]
     },
     {
-      "name": "Dilma Rousseff, Rafael Correa and Evo Morales",
+      "name": "Dilma Rousseff, Rafael Correa, Evo Morales",
       "role": "Ex-presidents of Brazil, Ecuador and Bolivia; members — Morales at the center of the group's Bolivia statements of 2019 and 2024.",
       "country": "Brazil / Ecuador / Bolivia",
       "sources": [
         "gdp-fundadores",
         "perfil-bolivia",
-        "infobae-evo"
+        "infobae-evo",
+        "gdp-evo-atentado"
       ]
     },
     {
@@ -403,10 +417,11 @@
     },
     {
       "name": "Clara López Obregón",
-      "role": "Colombian senator; founding member.",
+      "role": "Senator of Colombia 2022–2026; founding member.",
       "country": "Colombia",
       "sources": [
-        "gdp-fundadores"
+        "gdp-fundadores",
+        "redh-declaracion"
       ]
     },
     {
@@ -421,11 +436,13 @@
     },
     {
       "name": "Cuauhtémoc Cárdenas",
-      "role": "Mexican founding member; press reports of his later distancing are flagged for verification.",
-      "dates": "b. 1934",
+      "role": "Founding signatory from Mexico; the group's list names Cárdenas as 'integrante eterno'. The Mexican press reported the death, at 92, on 28 October 2026.",
+      "dates": "1934–2026",
       "country": "Mexico",
       "sources": [
-        "gdp-fundadores"
+        "gdp-fundadores",
+        "redh-declaracion",
+        "elimparcial-cardenas"
       ]
     },
     {
@@ -468,7 +485,7 @@
     },
     {
       "name": "Foro de São Paulo",
-      "relation": "The 1990 São Paulo forum of PARTIES — distinct from and coexisting with the Grupo de Puebla; the two met separately, simultaneously, in Tegucigalpa in June 2024. Documented in the sibling fsp project.",
+      "relation": "The 1990 São Paulo forum of PARTIES — distinct from and coexisting with the Grupo de Puebla; the two met in Tegucigalpa in the same week of June 2024, on separate days per EFE's advance report. Documented in the sibling fsp project.",
       "sources": [
         "swissinfo-tegucigalpa",
         "gisreports-fsp"
@@ -489,7 +506,7 @@
     "items": [
       {
         "title": "Grupo de Puebla ≠ Foro de São Paulo",
-        "text": "FSP: founded 1990 in São Paulo, by PARTIES (including the Cuban CP). Grupo de Puebla: founded 2019 in Puebla, by INDIVIDUALS. Both are active today and met separately, simultaneously, in Tegucigalpa in June 2024 — the cleanest single proof against the 'renaming' myth, which comes from opinion journalism (Diario Las Américas, ADN América, Infobae opinion) and is presented here as an attributed claim. Overlap of individuals (Lula's orbit) explains, but does not justify, the conflation.",
+        "text": "FSP: founded 1990 in São Paulo, by PARTIES (including the Cuban CP). Grupo de Puebla: founded 2019 in Puebla, by INDIVIDUALS. Both are active today and met in Tegucigalpa in the same week of June 2024, on separate days per EFE's advance report — the cleanest single proof against the 'renaming' myth, which comes from opinion journalism (Diario Las Américas, ADN América, Infobae opinion) and is presented here as an attributed claim. Overlap of individuals (Lula's orbit) explains, but does not justify, the conflation.",
         "sources": [
           "swissinfo-tegucigalpa",
           "diariolasamericas-mito",
@@ -569,14 +586,6 @@
       "type": "official"
     },
     {
-      "id": "gdp-comunicados",
-      "title": "Grupo de Puebla — Comunicados",
-      "url": "https://www.grupodepuebla.org/en/comunicados/",
-      "publisher": "Grupo de Puebla",
-      "type": "official",
-      "publisherNote": "volatile page"
-    },
-    {
       "id": "gdp-encuentro2",
       "title": "II Encuentro, Ciudad Autónoma de Buenos Aires",
       "url": "https://www.grupodepuebla.org/ii-encuentro-ciudad-autonoma-de-buenos-aires/",
@@ -616,6 +625,13 @@
       "id": "gdp-clajud",
       "title": "CLAJUD — Consejo Latinoamericano de Justicia y Democracia",
       "url": "https://www.grupodepuebla.org/en/clajud/",
+      "publisher": "Grupo de Puebla",
+      "type": "official"
+    },
+    {
+      "id": "gdp-publicaciones",
+      "title": "Grupo de Puebla — Publicaciones (book list with authors)",
+      "url": "https://www.grupodepuebla.org/publicaciones/",
       "publisher": "Grupo de Puebla",
       "type": "official"
     },
@@ -687,6 +703,13 @@
       "type": "official"
     },
     {
+      "id": "gdp-assange-correa",
+      "title": "El Grupo de Puebla reconoce el rol histórico de Rafael Correa en la protección de Julián Assange (October 2024)",
+      "url": "https://www.grupodepuebla.org/el-grupo-de-puebla-reconoce-el-rol-historico-de-rafael-correa-en-la-proteccion-de-julian-assange-y-respalda-la-reciente-resolucion-de-la-asamblea-parlamentaria-del-consejo-de-europa/",
+      "publisher": "Grupo de Puebla",
+      "type": "official"
+    },
+    {
       "id": "lulalivre-assange",
       "title": "Lula e Dilma se manifestam pela liberdade de Assange (December 2021)",
       "url": "https://lulalivre.org.br/2021/12/13/lula-e-dilma-se-manifestam-pela-liberdade-de-assange-junto-ao-grupo-de-puebla/",
@@ -748,7 +771,7 @@
     },
     {
       "id": "rpp-disenso",
-      "title": "Milei como 'alternativa al Grupo de Puebla y al Foro de São Paulo' (Fundación Disenso, via RPP)",
+      "title": "Javier Milei, una alternativa en Argentina al grupo de Puebla y al Foro de Sao Paulo, señaló director de Disenso (November 2023)",
       "url": "https://rpp.pe/mundo/argentina/javier-milei-una-alternativa-en-argentina-al-grupo-de-puebla-y-al-foro-de-sao-paulo-senalo-director-de-disenso-noticia-1518052",
       "publisher": "RPP",
       "type": "news",
@@ -759,6 +782,20 @@
       "title": "Gobierno boliviano responde al Grupo de Puebla (June 2024)",
       "url": "https://brujuladigital.net/politica/2024/06/27/gobierno-responde-al-grupo-de-puebla-y-dice-que-el-golpe-de-estado-esta-articulado-y-financiado-por-la-derecha-34713",
       "publisher": "Brújula Digital",
+      "type": "news"
+    },
+    {
+      "id": "gdp-zuniga",
+      "title": "Declaración urgente del Grupo de Puebla: la democracia en Bolivia está en riesgo (June 2024)",
+      "url": "https://www.grupodepuebla.org/declaracion-urgente-del-grupo-de-puebla-la-democracia-en-bolivia-esta-en-riesgo/",
+      "publisher": "Grupo de Puebla",
+      "type": "official"
+    },
+    {
+      "id": "correodelsur-zuniga",
+      "title": "Grupo de Puebla repudia a Zúñiga y pide a Arce frenar intervención militar (June 2024)",
+      "url": "https://correodelsur.com/politica/20240626/grupo-de-puebla-repudia-a-zuniga-y-pide-a-arce-frenar-intervencion-militar.html",
+      "publisher": "Correo del Sur",
       "type": "news"
     },
     {
@@ -791,16 +828,17 @@
       "publisherNote": "critical — labeled"
     },
     {
-      "id": "gdp-venezuela",
-      "title": "Comunicado sobre las elecciones en Venezuela (July 2024)",
-      "url": "https://www.grupodepuebla.org/en/comunicado-de-prensa-del-grupo-de-puebla-sobre-las-elecciones-en-venezuela/",
-      "publisher": "Grupo de Puebla",
-      "type": "official"
-    },
-    {
       "id": "emol-crisis",
       "title": "El complicado momento del Grupo de Puebla (Emol, August 2024)",
       "url": "https://www.emol.com/noticias/Internacional/2024/08/09/1139184/grupo-puebla-cuestionamientos-venezuela-albertofernandez.html",
+      "publisher": "Emol",
+      "type": "news",
+      "publisherNote": "center-right"
+    },
+    {
+      "id": "emol-venezuela-actas",
+      "title": "Observadores del Grupo de Puebla se suman a llamados de transparencia y piden liberar las actas (Emol, July 2024)",
+      "url": "https://www.emol.com/noticias/Internacional/2024/07/30/1138154/elecciones-venezuela-grupo-puebla-transparencia.html",
       "publisher": "Emol",
       "type": "news",
       "publisherNote": "center-right"
@@ -826,6 +864,13 @@
       "url": "https://www.infobae.com/america/agencias/2024/10/04/el-grupo-de-puebla-se-muestra-preocupado-por-campana-de-lawfare-contra-evo-morales/",
       "publisher": "Infobae/EFE",
       "type": "news"
+    },
+    {
+      "id": "gdp-evo-atentado",
+      "title": "Comunicado del Grupo de Puebla sobre el atentado al ex presidente Evo Morales (October 2024)",
+      "url": "https://www.grupodepuebla.org/comunicado-del-grupo-de-puebla-sobre-el-atentado-al-ex-presidente-evo-morales/",
+      "publisher": "Grupo de Puebla",
+      "type": "official"
     },
     {
       "id": "gdp-5anos",
@@ -864,6 +909,41 @@
       "publisherNote": "state-aligned, sympathetic — labeled"
     },
     {
+      "id": "gdp-bolivia-2026",
+      "title": "El Grupo de Puebla llama al diálogo en Bolivia y rechaza toda injerencia externa (May 2026)",
+      "url": "https://www.grupodepuebla.org/el-grupo-de-puebla-llama-al-dialogo-en-bolivia-y-rechaza-toda-injerencia-externa/",
+      "publisher": "Grupo de Puebla",
+      "type": "official"
+    },
+    {
+      "id": "gdp-cepeda-2026",
+      "title": "El Grupo de Puebla celebra el paso de Iván Cepeda a la segunda vuelta presidencial en Colombia (May 2026)",
+      "url": "https://www.grupodepuebla.org/el-grupo-de-puebla-celebra-el-paso-de-ivan-cepeda-a-la-segunda-vuelta-presidencial-en-colombia/",
+      "publisher": "Grupo de Puebla",
+      "type": "official"
+    },
+    {
+      "id": "gdp-peru-2026",
+      "title": "El Grupo de Puebla se reúne con el candidato presidencial Roberto Sánchez (June 2026)",
+      "url": "https://www.grupodepuebla.org/el-grupo-de-puebla-se-reune-con-el-candidato-presidencial-roberto-sanchez-y-respalda-el-uso-de-los-mecanismos-institucionales-en-defensa-del-voto-peruano/",
+      "publisher": "Grupo de Puebla",
+      "type": "official"
+    },
+    {
+      "id": "gdp-espana-2026",
+      "title": "El 65% de los españoles cree que existe lawfare: el Grupo de Puebla alerta sobre una señal de alarma democrática (July 2026)",
+      "url": "https://www.grupodepuebla.org/el-65-de-los-espanoles-cree-que-existe-lawfare-el-grupo-de-puebla-alerta-sobre-una-senal-de-alarma-democratica/",
+      "publisher": "Grupo de Puebla",
+      "type": "official"
+    },
+    {
+      "id": "elimparcial-cardenas",
+      "title": "Muere Cuauhtémoc Cárdenas a los 92 años (October 2026)",
+      "url": "https://www.elimparcial.com/mexico/2026/10/28/muere-cuauhtemoc-cardenas-a-los-92-anos-fundador-del-prd-y-tres-veces-candidato-presidencial/",
+      "publisher": "El Imparcial",
+      "type": "news"
+    },
+    {
       "id": "wikipedia-pi",
       "title": "Progressive International",
       "url": "https://en.wikipedia.org/wiki/Progressive_International",
@@ -888,7 +968,7 @@
     },
     {
       "id": "infobae-relevo",
-      "title": "'¿El Grupo de Puebla, el relevo del Foro de São Paulo?' (opinion — attributed)",
+      "title": "El Grupo de Puebla: ¿el relevo del Foro de Sao Paulo? (opinion, October 2023 — attributed)",
       "url": "https://www.infobae.com/america/opinion/2023/10/08/el-grupo-de-puebla-el-relevo-del-foro-de-sao-paulo/",
       "publisher": "Infobae",
       "type": "analysis",
