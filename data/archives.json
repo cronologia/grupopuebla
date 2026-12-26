@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "http://www.cubadebate.cu/noticias/2021/02/11/grupo-de-puebla-presenta-manifiesto-progresista-para-contrarrestar-al-neoliberalismo/": {
       "refId": "cubadebate-manifiesto",
@@ -19,6 +19,12 @@
       "archiveUrl": "https://web.archive.org/web/20260803100908/https://brujuladigital.net/politica/2024/06/27/gobierno-responde-al-grupo-de-puebla-y-dice-que-el-golpe-de-estado-esta-articulado-y-financiado-por-la-derecha-34713",
       "timestamp": "20260803100908",
       "checkedAt": "2026-08-03"
+    },
+    "https://correodelsur.com/politica/20240626/grupo-de-puebla-repudia-a-zuniga-y-pide-a-arce-frenar-intervencion-militar.html": {
+      "refId": "correodelsur-zuniga",
+      "archiveUrl": "https://web.archive.org/web/20250412082515/https://correodelsur.com/politica/20240626/grupo-de-puebla-repudia-a-zuniga-y-pide-a-arce-frenar-intervencion-militar.html",
+      "timestamp": "20250412082515",
+      "checkedAt": "2026-12-26"
     },
     "https://dialogopolitico.org/agenda/izquierda-autoritaria-galaxia-rosa-honduras/": {
       "refId": "dialogo-galaxia",
@@ -86,6 +92,12 @@
       "timestamp": "20260414130526",
       "checkedAt": "2026-07-30"
     },
+    "https://www.elimparcial.com/mexico/2026/10/28/muere-cuauhtemoc-cardenas-a-los-92-anos-fundador-del-prd-y-tres-veces-candidato-presidencial/": {
+      "refId": "elimparcial-cardenas",
+      "archiveUrl": "https://web.archive.org/web/20261113083849/https://www.elimparcial.com/mexico/2026/10/28/muere-cuauhtemoc-cardenas-a-los-92-anos-fundador-del-prd-y-tres-veces-candidato-presidencial/",
+      "timestamp": "20261113083849",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.emol.com/noticias/Internacional/2020/01/24/974540/Grupo-Puebla-Baltasar-Garzon-DDHH.html": {
       "refId": "emol-clajud",
       "archiveUrl": "https://web.archive.org/web/20250209171928/https://www.emol.com/noticias/Internacional/2020/01/24/974540/Grupo-Puebla-Baltasar-Garzon-DDHH.html",
@@ -104,6 +116,12 @@
       "timestamp": "20240905182044",
       "checkedAt": "2026-07-30"
     },
+    "https://www.emol.com/noticias/Internacional/2024/07/30/1138154/elecciones-venezuela-grupo-puebla-transparencia.html": {
+      "refId": "emol-venezuela-actas",
+      "archiveUrl": "https://web.archive.org/web/20240906053430/https://www.emol.com/noticias/Internacional/2024/07/30/1138154/elecciones-venezuela-grupo-puebla-transparencia.html",
+      "timestamp": "20240906053430",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.emol.com/noticias/Internacional/2024/08/09/1139184/grupo-puebla-cuestionamientos-venezuela-albertofernandez.html": {
       "refId": "emol-crisis",
       "archiveUrl": "https://web.archive.org/web/20260502163851/https://www.emol.com/noticias/Internacional/2024/08/09/1139184/grupo-puebla-cuestionamientos-venezuela-albertofernandez.html",
@@ -121,6 +139,30 @@
       "archiveUrl": "https://web.archive.org/web/20260314020258/https://www.gisreportsonline.com/r/sao-paulo-forum/",
       "timestamp": "20260314020258",
       "checkedAt": "2026-07-30"
+    },
+    "https://www.grupodepuebla.org/comunicado-del-grupo-de-puebla-sobre-el-atentado-al-ex-presidente-evo-morales/": {
+      "refId": "gdp-evo-atentado",
+      "archiveUrl": "https://web.archive.org/web/20260720161846/https://www.grupodepuebla.org/comunicado-del-grupo-de-puebla-sobre-el-atentado-al-ex-presidente-evo-morales/",
+      "timestamp": "20260720161846",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.grupodepuebla.org/declaracion-urgente-del-grupo-de-puebla-la-democracia-en-bolivia-esta-en-riesgo/": {
+      "refId": "gdp-zuniga",
+      "archiveUrl": "https://web.archive.org/web/20260316154216/https://www.grupodepuebla.org/declaracion-urgente-del-grupo-de-puebla-la-democracia-en-bolivia-esta-en-riesgo/",
+      "timestamp": "20260316154216",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.grupodepuebla.org/el-grupo-de-puebla-celebra-el-paso-de-ivan-cepeda-a-la-segunda-vuelta-presidencial-en-colombia/": {
+      "refId": "gdp-cepeda-2026",
+      "archiveUrl": "https://web.archive.org/web/20260717054336/https://www.grupodepuebla.org/el-grupo-de-puebla-celebra-el-paso-de-ivan-cepeda-a-la-segunda-vuelta-presidencial-en-colombia/",
+      "timestamp": "20260717054336",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.grupodepuebla.org/el-grupo-de-puebla-reconoce-el-rol-historico-de-rafael-correa-en-la-proteccion-de-julian-assange-y-respalda-la-reciente-resolucion-de-la-asamblea-parlamentaria-del-consejo-de-europa/": {
+      "refId": "gdp-assange-correa",
+      "archiveUrl": "https://web.archive.org/web/20260215103142/https://www.grupodepuebla.org/el-grupo-de-puebla-reconoce-el-rol-historico-de-rafael-correa-en-la-proteccion-de-julian-assange-y-respalda-la-reciente-resolucion-de-la-asamblea-parlamentaria-del-consejo-de-europa/",
+      "timestamp": "20260215103142",
+      "checkedAt": "2026-12-26"
     },
     "https://www.grupodepuebla.org/en/clajud/": {
       "refId": "gdp-clajud",
@@ -223,6 +265,12 @@
       "archiveUrl": "https://web.archive.org/web/20260226195705/https://www.grupodepuebla.org/pepe-mujica-el-grupo-de-puebla-despide-al-hombre-que-sirvio-sin-privilegios/",
       "timestamp": "20260226195705",
       "checkedAt": "2026-07-30"
+    },
+    "https://www.grupodepuebla.org/publicaciones/": {
+      "refId": "gdp-publicaciones",
+      "archiveUrl": "https://web.archive.org/web/20261220010319/https://www.grupodepuebla.org/publicaciones/",
+      "timestamp": "20261220010319",
+      "checkedAt": "2026-12-26"
     },
     "https://www.grupodepuebla.org/vii-encuentro-ciudad-de-mexico/": {
       "refId": "gdp-encuentro7",
